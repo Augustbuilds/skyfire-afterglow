@@ -1,0 +1,19 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Skyfire: Afterglow",
+  "title": "Serpent River",
+  "prompt": {
+    "format": "Arcade flow flight game in the browser, Three.js, 16:9, no build step, runs offline",
+    "scene": "A jet skims a turquoise river through red-rock canyons at golden hour, threading glowing rings while the sun flares over the ridges.",
+    "gameplay": "a 20 km river canyon loop; fly through golden rings to build a combo up to x8, skim low for a multiplier, boost through the sound barrier for a sonic boom; crash and respawn at the next ring in three seconds",
+    "look": "golden-hour light, warm haze, river spray, procedural red-rock, granite and autumn forest sections",
+    "sound": "each ring in a combo chimes one note higher than the last",
+    "avoid": [
+      "cartoon or low-poly look",
+      "flat untextured terrain",
+      "loading screens or sign-ups",
+      "external downloads at runtime"
+    ]
+  }
+}

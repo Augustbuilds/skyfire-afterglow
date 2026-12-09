@@ -1,0 +1,19 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Skyfire: Afterglow",
+  "title": "Slot Canyon",
+  "prompt": {
+    "format": "Arcade flow flight game in the browser, Three.js, 16:9, no build step, runs offline",
+    "scene": "An F-22 threads a narrow slot canyon at pink dawn, walls of banded rock rising on both sides, a ring glowing over the water ahead.",
+    "gameplay": "rings, skimming bonus and DANGER CLOSE under 11 m, treetop bonus; four times of day; autopilot and a cinematic director for recording",
+    "look": "pink-dawn light, banded canyon walls, mirror-calm water, a minimal HUD with speed, boost and a mini map",
+    "sound": "engine and wind synthesised live, ring chimes rising in pitch",
+    "avoid": [
+      "cartoon or low-poly look",
+      "flat untextured terrain",
+      "loading screens or sign-ups",
+      "external downloads at runtime"
+    ]
+  }
+}

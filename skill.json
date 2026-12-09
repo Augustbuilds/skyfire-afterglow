@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/skill.schema.json",
+  "id": "skyfire-afterglow",
+  "title": "Skyfire: Afterglow",
+  "status": "published",
+  "group": "Games",
+  "category": "Arcade flight",
+  "medium": "Three.js",
+  "description": "An arcade flow flight game down a 20 km river canyon at golden hour: rings, combos, skimming and sonic booms.",
+  "aspect": [
+    1600,
+    900
+  ],
+  "cover": {
+    "example": "serpent-river"
+  },
+  "play": {
+    "dir": "source"
+  },
+  "examples": [
+    {
+      "id": "serpent-river",
+      "note": "Golden hour on the Serpent River, ring after ring."
+    },
+    {
+      "id": "slot-canyon",
+      "note": "Pink dawn in the slot canyon, an F-22 a few metres off the water."
+    }
+  ]
+}

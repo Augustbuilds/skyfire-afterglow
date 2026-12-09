@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SKYFIRE: AFTERGLOW</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="./style.css" />
+  <script type="importmap">
+    { "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+  </script>
+</head>
+<body>
+  <canvas id="gl"></canvas>
+
+  <!-- in-game HUD -->
+  <div id="hud" class="hidden">
+    <div id="hud-top">
+      <div id="score">0</div>
+      <div id="mult-row"><span id="mult">×1.0</span><span id="combo"></span></div>
+    </div>
+    <div id="hud-left">
+      <div class="lbl">LAP <b id="lap">1</b></div>
+      <div id="laptime">0:00.0</div>
+      <div class="lbl dim">BEST LAP <b id="bestlap">—</b></div>
+      <div class="lbl dim">RING <b id="ringc">0</b></div>
+      <div class="lbl dim">HIGH SCORE <b id="hiscore">0</b></div>
+    </div>
+    <canvas id="minimap" width="360" height="360"></canvas>
+    <div id="hud-bottom">
+      <div id="skim" class="off">SKIMMING <b>×2</b></div>
+      <div id="spd-row">
+        <div class="gauge"><div id="spd">0</div><div class="u">KM/H</div></div>
+        <div class="boost"><div class="bl">BOOST</div><div id="boostbar"><div id="boostfill"></div></div></div>
+        <div class="gauge"><div id="agl">0</div><div class="u">M AGL</div></div>
+      </div>
+    </div>
+    <div id="marker"><div class="br"></div><span id="mdist"></span></div>
+    <div id="arrow">➤</div>
+    <div id="reticle"></div>
+    <div id="popups"></div>
+    <div id="banner"></div>
+    <div id="tag"></div>
+    <div id="warn"></div>
+  </div>
+
+  <!-- loading -->
+  <div id="loading" class="screen">
+    <div class="brand"><span class="sky">SKYFIRE</span><span class="ag">AFTERGLOW</span></div>
+    <div class="bar"><div id="loadbar"></div></div>
+    <div id="loadtext">Raising mountains…</div>
+  </div>
+
+  <!-- title -->
+  <div id="title" class="screen hidden">
+    <div class="brand big"><span class="sky">SKYFIRE</span><span class="ag">AFTERGLOW</span></div>
+    <div class="tagline">Thread the Serpent River at golden hour. Fly low. Fly fast. Don't blink.</div>
+    <div class="opts">
+      <div class="opt"><div class="ol">LIGHT</div><div class="chips" id="opt-time"></div></div>
+      <div class="opt"><div class="ol">JET</div><div class="chips" id="opt-jet"></div></div>
+      <div class="opt"><div class="ol">QUALITY</div><div class="chips" id="opt-q"></div></div>
+    </div>
+    <button id="btn-fly">FLY <span>▸</span></button>
+    <div class="keys">
+      <span><b>W/S</b> pitch</span><span><b>A/D</b> bank &amp; turn</span><span><b>Q/E</b> roll</span>
+      <span><b>SPACE</b> boost</span><span><b>X</b> airbrake</span><span><b>CLICK</b> mouse-aim</span>
+      <span><b>C</b> camera</span><span><b>V</b> cinematic</span><span><b>O</b> autopilot</span>
+      <span><b>B</b> slow-mo</span><span><b>H</b> hide HUD</span><span><b>T</b> time of day</span>
+    </div>
+    <div class="credits">Aircraft models by manilov.ap (Sketchfab, CC BY 4.0) · Textures ambientCG (CC0) · Built with three.js</div>
+  </div>
+
+  <!-- pause -->
+  <div id="pause" class="screen hidden">
+    <div class="brand small"><span class="sky">PAUSED</span></div>
+    <div class="panel">
+      <label><input type="checkbox" id="chk-invert" /> Invert pitch (W = pull up)</label>
+      <label>Volume <input type="range" id="vol" min="0" max="1" step="0.01" /></label>
+    </div>
+    <div class="btns"><button id="btn-resume">RESUME</button><button id="btn-restart" class="ghost">RESTART RUN</button><button id="btn-menu" class="ghost">MAIN MENU</button></div>
+  </div>
+
+  <div id="fps" class="hidden"></div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
