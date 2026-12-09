@@ -20,11 +20,13 @@
   "examples": [
     {
       "id": "serpent-river",
-      "note": "Golden hour on the Serpent River, ring after ring."
+      "note": "Golden hour on the Serpent River, ring after ring.",
+      "play": "?t=golden"
     },
     {
       "id": "slot-canyon",
-      "note": "Pink dawn in the slot canyon, an F-22 a few metres off the water."
+      "note": "Pink dawn in the slot canyon, an F-22 a few metres off the water.",
+      "play": "?t=dawn"
     }
   ]
 }
