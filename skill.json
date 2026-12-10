@@ -1,5 +1,5 @@
 {
-  "$schema": "../../schema/skill.schema.json",
+  "$schema": "https://codes.innocrafted.com/schema/skill.schema.json",
   "id": "skyfire-afterglow",
   "title": "Skyfire: Afterglow",
   "status": "published",
