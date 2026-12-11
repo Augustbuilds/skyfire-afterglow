@@ -50,7 +50,7 @@ water, break the sound barrier. **[Play it live](https://codes.innocrafted.com/p
 
 URL options set the quality, time, jet, camera and HUD: `?q=ultra&t=dusk&jet=f14&auto=1&cam=cinema&hud=0`.
 
-To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustian24/innocrafted-render): `node render.mjs ../skyfire-afterglow --list`.
+To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustbuilds/innocrafted-render): `node render.mjs ../skyfire-afterglow --list`.
 
 ## Use the skill
 
